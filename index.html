@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palak Sachin Parab | AI/ML Specialist & Full-Stack Developer</title>
+    <meta name="description" content="Personal Portfolio of Palak Sachin Parab, a Computer Science student specializing in Artificial Intelligence, Machine Learning, and Full-Stack Web Development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor (Interactive Aesthetic) -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <!-- Background Grid & Gradient Orbs -->
+    <div class="bg-grid"></div>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-header" id="header">
+        <div class="nav-container container">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                <span class="logo-accent">&lt;</span>Palak<span class="logo-dot">.</span>AI<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <!-- Desktop Nav Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Resume CTA Button -->
+                <a href="#contact" class="btn btn-outline nav-cta-btn">Hire Me</a>
+
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle navigation menu">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section class="section hero-section" id="home">
+            <div class="hero-container container grid-2">
+                <div class="hero-data scroll-reveal reveal-left">
+                    <span class="hero-subtitle">Building Intelligent Applications</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Palak Parab</span>
+                    </h1>
+                    <h2 class="hero-typed-heading">
+                        I specialize in <span class="typed-text" id="typed-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Motivated Computer Science student specializing in Artificial Intelligence and Machine Learning. Proficient in Python, React, Flask, and building secure, intelligent web applications.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-glass">
+                            <span>Get in Touch</span>
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:palakparab3105@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual scroll-reveal reveal-right">
+                    <div class="hero-visual-wrapper">
+                        <!-- Neon Ring Canvas/Border Details -->
+                        <div class="avatar-ring ring-1"></div>
+                        <div class="avatar-ring ring-2"></div>
+                        <div class="avatar-ring ring-3"></div>
+                        <div class="avatar-img-card glass-card">
+                            <img src="assets/developer_avatar.svg" alt="Palak Sachin Parab avatar" class="avatar-img" id="hero-avatar">
+                            <div class="tech-badge badge-html" title="Python"><i class="fa-brands fa-python"></i></div>
+                            <div class="tech-badge badge-css" title="React"><i class="fa-brands fa-react"></i></div>
+                            <div class="tech-badge badge-js" title="JavaScript"><i class="fa-brands fa-js"></i></div>
+                            <div class="tech-badge badge-react" title="Database"><i class="fa-solid fa-database"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll down to About section">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+                <span class="mouse-arrow"><i class="fa-solid fa-angle-down"></i></span>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-subtitle">Get to Know Me</span>
+                    <h2 class="section-title">About My Journey</h2>
+                    <div class="section-separator"></div>
+                </div>
+
+                <div class="about-grid grid-2">
+                    <div class="about-info scroll-reveal reveal-left">
+                        <h3 class="about-greeting">Palak Sachin Parab</h3>
+                        <p class="about-text">
+                            I am a Computer Science student specializing in Artificial Intelligence and Machine Learning. With hands-on experience building intelligent real-world applications, I bridge modern front-end technologies like React with robust back-end systems like Flask and Python.
+                        </p>
+                        <p class="about-text">
+                            I focus on designing secure systems, leveraging natural language processing, integrating Hugging Face APIs, and creating responsive web layouts. I have developed blockchain-secured voting solutions, smart catalog portals, and AI finance tools.
+                        </p>
+                        
+                        <!-- Timeline Section (Education) -->
+                        <div class="education-timeline" style="margin-top: 2rem;">
+                            <h4 style="margin-bottom: 1rem; color: var(--accent-light);"><i class="fa-solid fa-graduation-cap"></i> Education Timeline</h4>
+                            <div style="border-left: 2px solid var(--border-color); padding-left: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem; position: relative;">
+                                <div style="position: relative;">
+                                    <span style="position: absolute; left: -29.5px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent);"></span>
+                                    <strong style="color: var(--text-primary); font-size: 0.95rem;">B.E CSE (Artificial Intelligence & Machine Learning)</strong>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0.1rem 0;">Sindhudurg Shikshan Prasarak Mandal's College Of Engineering</p>
+                                    <span style="font-size: 0.8rem; color: var(--accent-light); font-weight: 600;">2024 — 2028 | Kankavli, Sindhudurg</span>
+                                </div>
+                                <div style="position: relative;">
+                                    <span style="position: absolute; left: -29.5px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);"></span>
+                                    <strong style="color: var(--text-primary); font-size: 0.95rem;">HSC (Science)</strong>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0.1rem 0;">MILAGRIS Junior College</p>
+                                    <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">Class of 2024</span>
+                                </div>
+                                <div style="position: relative;">
+                                    <span style="position: absolute; left: -29.5px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);"></span>
+                                    <strong style="color: var(--text-primary); font-size: 0.95rem;">SSC</strong>
+                                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0.1rem 0;">Sai Holy Faith High School</p>
+                                    <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">Class of 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-skills scroll-reveal reveal-right">
+                        <div class="skills-tabs">
+                            <button class="skill-tab-btn active" data-tab="tech">Technical Skills</button>
+                            <button class="skill-tab-btn" data-tab="tools">Tools & Platforms</button>
+                        </div>
+
+                        <!-- Technical Skills Tab Content -->
+                        <div class="skill-tab-content active" id="tab-tech">
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-brands fa-python skill-icon html-color"></i> AI/ML & Python (Hugging Face API, NLP, face-api.js)</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-brands fa-js skill-icon js-color"></i> JavaScript & React (DOM, API Integration, Chart.js)</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-solid fa-code skill-icon react-color"></i> Web Development (HTML5, CSS3, Tailwind CSS)</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="95%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-solid fa-database skill-icon node-color"></i> Database (MySQL PDO, SQLite, ORM, PostgreSQL)</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tools & Methods Tab Content -->
+                        <div class="skill-tab-content" id="tab-tools">
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-brands fa-git-alt skill-icon git-color"></i> Git & GitHub Version Control</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-solid fa-gears skill-icon performance-color"></i> Backend Development (Flask, PHP, REST APIs)</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name"><i class="fa-solid fa-cube skill-icon design-color"></i> Tools & Platforms (VS Code, Docker, Jupyter)</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Dynamic Stats Cards (Interactions) -->
+                        <div class="about-stats" style="margin-top: 2rem;">
+                            <div class="stat-card glass-card">
+                                <span class="stat-num" data-val="3">0</span><span class="stat-plus"></span>
+                                <span class="stat-label">AI Projects</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-num" data-val="3">0</span><span class="stat-plus"></span>
+                                <span class="stat-label">Certificates</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-num" data-val="4">0</span><span class="stat-plus"></span>
+                                <span class="stat-label">Languages</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section (Embedded Showcase) -->
+        <section class="section certificates-section" style="padding-top: 2rem;">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-subtitle">Credentials & Courses</span>
+                    <h3 class="section-title">Certifications</h3>
+                    <div class="section-separator"></div>
+                </div>
+                
+                <div class="grid-3 scroll-reveal reveal-bottom">
+                    <!-- Cert 1 -->
+                    <div class="certificate-card glass-card" style="padding: 1.75rem; display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                        <div>
+                            <div style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"><i class="fa-brands fa-html5"></i></div>
+                            <h4 style="font-size: 1.1rem; margin-bottom: 0.5rem;">HTML & CSS: The Complete Web Development Guide</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Completed hands-on course covering HTML5 and CSS3 for building responsive, modern websites.</p>
+                        </div>
+                        <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px;">Issued by Udemy</span>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="certificate-card glass-card" style="padding: 1.75rem; display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                        <div>
+                            <div style="font-size: 2rem; color: var(--accent-light); margin-bottom: 1rem;"><i class="fa-brands fa-php"></i></div>
+                            <h4 style="font-size: 1.1rem; margin-bottom: 0.5rem;">PHP for Beginners: The Complete PHP MySQL PDO Course</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Completed course covering PHP backend development, MySQL database integration, and PDO.</p>
+                        </div>
+                        <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px;">Issued by Udemy (Web Coding)</span>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="certificate-card glass-card" style="padding: 1.75rem; display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                        <div>
+                            <div style="font-size: 2rem; color: #ec4899; margin-bottom: 1rem;"><i class="fa-brands fa-python"></i></div>
+                            <h4 style="font-size: 1.1rem; margin-bottom: 0.5rem;">Python Complete Course & Flask Framework, HTML Essentials</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Completed hands-on course covering Python programming, Flask web framework, and HTML essentials.</p>
+                        </div>
+                        <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px;">Issued by Udemy (Horizon Tech)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-subtitle">My Intelligent Builds</span>
+                    <h2 class="section-title">Academic & AI Projects</h2>
+                    <div class="section-separator"></div>
+                </div>
+
+                <!-- Projects Filter Buttons -->
+                <div class="project-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="ai">AI / ML Integration</button>
+                    <button class="filter-btn" data-filter="web">Fullstack Web</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid grid-3">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card scroll-reveal reveal-bottom" data-category="ai">
+                        <div class="project-image-wrapper">
+                            <img src="assets/project_library.svg" alt="Library Management System Preview" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-action-btn" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#contact" class="project-action-btn" aria-label="Request Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-tag">AI & Fullstack</span>
+                            <h3 class="project-card-title">Library Management System</h3>
+                            <p class="project-description">
+                                AI-integrated smart library platform featuring natural language search, book recommendation models, book demand forecasting charts, and due date reminders.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>React</span>
+                                <span>Python/Flask</span>
+                                <span>SQLite</span>
+                                <span>NLP Search</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card scroll-reveal reveal-bottom" data-category="ai">
+                        <div class="project-image-wrapper">
+                            <img src="assets/project_voting.svg" alt="FaceSecure Voting App Preview" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-action-btn" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#contact" class="project-action-btn" aria-label="Request Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-tag">Biometrics & Blockchain</span>
+                            <h3 class="project-card-title">FaceSecure Vote</h3>
+                            <p class="project-description">
+                                Secure digital voting system with multi-layer authentication using facial recognition and liveness detection. Incorporates SHA-256 voting blocks and 2FA.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>face-api.js</span>
+                                <span>Flask</span>
+                                <span>SHA-256</span>
+                                <span>SQLite</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card scroll-reveal reveal-bottom" data-category="web">
+                        <div class="project-image-wrapper">
+                            <img src="assets/project_tracker.svg" alt="Smart Expense Tracker Preview" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-action-btn" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#contact" class="project-action-btn" aria-label="Request Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-tag">Finance & LLM API</span>
+                            <h3 class="project-card-title">Smart Expense Tracker</h3>
+                            <p class="project-description">
+                                Personal finance tracking app using React and Flask. Integrates LLMs for automated transaction categorization, budget alerts, and Chart.js dashboards.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>React</span>
+                                <span>Flask</span>
+                                <span>LLM API</span>
+                                <span>Chart.js</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section (Visual Cards) -->
+        <section class="section hobbies-section" style="padding-top: 2rem;">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-subtitle">Beyond the Screen</span>
+                    <h3 class="section-title">My Hobbies & Interests</h3>
+                    <div class="section-separator"></div>
+                </div>
+
+                <div class="grid-2 scroll-reveal reveal-bottom">
+                    <!-- Hobby 1 -->
+                    <div class="hobby-card glass-card" style="padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
+                        <div style="font-size: 2.2rem; color: #ec4899;"><i class="fa-solid fa-person-dancing"></i></div>
+                        <div>
+                            <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Dancing</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Passionate about dance as a form of creative expression and physical fitness. Enjoy learning different dance styles, exploring diverse choreographies, and performing on stage.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hobby 2 -->
+                    <div class="hobby-card glass-card" style="padding: 2rem; display: flex; align-items: flex-start; gap: 1.5rem;">
+                        <div style="font-size: 2.2rem; color: #8b5cf6;"><i class="fa-solid fa-shirt"></i></div>
+                        <div>
+                            <h4 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Fashion</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Keen interest in fashion styling, modern trends, and personal aesthetics. Enjoy curating coordinated outfits, tracking contemporary design, and creative styling aesthetics.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-separator"></div>
+                </div>
+
+                <div class="contact-grid grid-2">
+                    <div class="contact-info scroll-reveal reveal-left">
+                        <h3 class="contact-info-title">Let's build something intelligent together!</h3>
+                        <p class="contact-info-text">
+                            I am open to internship opportunities, research collaborations, and full-stack development roles. Feel free to shoot me a message or contact me via my details.
+                        </p>
+
+                        <div class="contact-cards">
+                            <div class="contact-info-card glass-card">
+                                <div class="contact-icon-box"><i class="fa-regular fa-envelope"></i></div>
+                                <div class="contact-card-details">
+                                    <span class="card-label">Email Me</span>
+                                    <a href="mailto:palakparab3105@gmail.com" class="card-value">palakparab3105@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card glass-card">
+                                <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-card-details">
+                                    <span class="card-label">Call Me</span>
+                                    <a href="tel:8263960251" class="card-value">+91 8263960251</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-card glass-card">
+                                <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-card-details">
+                                    <span class="card-label">Location</span>
+                                    <span class="card-value">Kudal, Maharashtra, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-wrapper glass-card scroll-reveal reveal-right">
+                        <form id="contact-form" class="contact-form" autocomplete="off">
+                            <div class="form-row grid-2">
+                                <div class="input-group">
+                                    <input type="text" id="form-name" required placeholder=" ">
+                                    <label for="form-name">Your Name</label>
+                                    <span class="input-line"></span>
+                                </div>
+                                <div class="input-group">
+                                    <input type="email" id="form-email" required placeholder=" ">
+                                    <label for="form-email">Your Email</label>
+                                    <span class="input-line"></span>
+                                </div>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="form-subject" required placeholder=" ">
+                                <label for="form-subject">Subject</label>
+                                <span class="input-line"></span>
+                            </div>
+                            <div class="input-group">
+                                <textarea id="form-message" required rows="5" placeholder=" "></textarea>
+                                <label for="form-message">Your Message</label>
+                                <span class="input-line"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <!-- Success Overlay (Animated HTML element) -->
+                        <div class="form-success-overlay" id="form-success-overlay">
+                            <div class="success-icon-wrapper">
+                                <div class="success-circle"></div>
+                                <div class="success-check"><i class="fa-solid fa-check"></i></div>
+                            </div>
+                            <h3 class="success-title">Message Sent!</h3>
+                            <p class="success-desc">Thank you for reaching out, Palak will get back to you shortly.</p>
+                            <button class="btn btn-glass" id="success-close-btn">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content text-center">
+            <a href="#home" class="footer-logo">
+                <span class="logo-accent">&lt;</span>Palak<span class="logo-dot">.</span>AI<span class="logo-accent">/&gt;</span>
+            </a>
+            <p class="footer-tagline">Designing and engineering intelligent digital interfaces.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-separator"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Palak Sachin Parab. All Rights Reserved. Built with <i class="fa-solid fa-heart footer-heart"></i>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button with Scroll Progress Circular Border -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fa-solid fa-arrow-up up-arrow"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
